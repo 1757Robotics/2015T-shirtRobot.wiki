@@ -1,4 +1,4 @@
-To get familiarized with the github workflow, go [here](https://guides.github.com/introduction/flow/).
+To get familiarized with the github workflow, go [here](https://guides.github.com/introduction/flow/) or [here](http://rogerdudler.github.io/git-guide/)
  
 We are going to be interfacing with the team's github completely though eclipse and the management tools on this website.
 
