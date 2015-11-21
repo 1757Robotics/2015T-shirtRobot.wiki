@@ -16,7 +16,9 @@ Make sure that your Eclipse has the MyLyn plugin, that uses Egit/Jgit to interac
 
 **How to add your changes to GitHub**: Make sure you have completed the steps above first. 
 1. Right click on the project and go to Team--> SwitchTo--> and make that the correct branch you want to add to is selected. If you don't see all the branches go to Team--> Reset. _The Main branch doesn't let you commit_
+
 2. Go to Team--> Commit. Type in a descriptive message of what you changed, and click on "Commit and Push". _If you choose commit, it will only change your local version_. 
+
 3. Enter your username and password and click OK. 
 
 **How to Merge a branch**: TODO
