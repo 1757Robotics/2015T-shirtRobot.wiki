@@ -23,11 +23,11 @@ Make sure that your Eclipse has the MyLyn plugin, that uses Egit/Jgit to interac
 
 1. Right click on the project and go to Team--> SwitchTo--> 
 
-2. Either create a branch with a meaningful name or select correct branch you want to add to. If you don't see all the branches select other, view the remote branches and select the proper branch._
+2. Either create a branch with a meaningful name or select correct branch you want to add to. _If you don't see all the branches select other, view the remote branches and select the proper branch._
 
 **How to add your changes to GitHub**: Before doing this, make sure you have completed the steps above first, and that you are committing to the right branch. 
 
-1. Go to Team--> Commit. Type in a descriptive message of what you changed, and click on "Commit and Push". _If you choose commit, it will only change your local version in your git folder_. 
+1. Go to Team--> Commit. Type in a descriptive message of what you changed, and click on "Commit and Push". _If you choose commit, it will only change your local version in your git folder._
 
 
 2. Enter your username and password and click OK. 
@@ -37,7 +37,7 @@ This means that the remote branch has received commits which your local branch d
 	
 
 
-**How to Submit a Pull Request**:  When you think your work on the branch should be added to the main code branches, you can submit a pull request on --Talk to Ryan or Andrew
+**How to Submit a Pull Request**:  When you think your work on the branch should be added to the main code branches, you can submit a pull request on -- Talk to Ryan or Andrew
 
 
 
