@@ -19,17 +19,25 @@ Make sure that your Eclipse has the MyLyn plugin, that uses Egit/Jgit to interac
 
 6. Click Finish 
 
-**How to create a branch off the Main project**: TODO 
-Right click on the project and go to Team--> SwitchTo--> and make that the correct branch you want to add to is selected. If you don't see all the branches go to Team--> Pull.
+**How to choose/create a branch to work in**: When adding code to the project, make a branch, or use a branch that is meant for your changes, so they can be added later on.
 
-**How to add your changes to GitHub**: Make sure you have completed the steps above first. 
+1. Right click on the project and go to Team--> SwitchTo--> 
 
-1.  Fast Forward problem explanation TODO
+2. Either create a branch with a meaningful name or select correct branch you want to add to. If you don't see all the branches select other, view the remote branches and select the proper branch._
 
-2. Go to Team--> Commit. Type in a descriptive message of what you changed, and click on "Commit and Push". _If you choose commit, it will only change your local version_. 
+**How to add your changes to GitHub**: Before doing this, make sure you have completed the steps above first, and that you are committing to the right branch. 
 
-3. Enter your username and password and click OK. 
+1. Go to Team--> Commit. Type in a descriptive message of what you changed, and click on "Commit and Push". _If you choose commit, it will only change your local version in your git folder_. 
 
-**How to Submit a Pull Request**: TODO When you think your work on the branch should be added to the main code branches
+
+2. Enter your username and password and click OK. 
+
+3.  _If you get a fast-forward error when committing read below, if not, skip this step_
+This means that the remote branch has received commits which your local branch does not have. Essentially, the remote and local files are out of sync and this error attempts to avoid any loss of work. -- Talk to Ryan or Andrew
+	
+
+
+**How to Submit a Pull Request**:  When you think your work on the branch should be added to the main code branches, you can submit a pull request on --Talk to Ryan or Andrew
+
 
 
